@@ -1,0 +1,25 @@
+# Popustomat
+
+> Verified price-drop tracker for Balkan e-commerce stores. Tracks real price history and filters out fake or inflated discounts.
+
+## Markets
+
+- [Srbija (RS)](https://popustomat.com/#rs): Currency RSD, 492 verified deals, 755 catalog offers (store-stated discount)
+- [Hrvatska (HR)](https://popustomat.com/#hr): Currency EUR, 615 verified deals, 1369 catalog offers (store-stated discount)
+- [BiH (BA)](https://popustomat.com/#ba): Currency BAM, 2 verified deals, 369 catalog offers (store-stated discount)
+- [MK (MK)](https://popustomat.com/#mk): Currency MKD, 2 verified deals, 318 catalog offers (store-stated discount)
+- [CG (ME)](https://popustomat.com/#me): Currency EUR, 2 verified deals, 118 catalog offers (store-stated discount)
+- [Slovenija (SI)](https://popustomat.com/#si): Currency EUR, 1 verified deals, 903 catalog offers (store-stated discount)
+- [Türkiye (TR)](https://popustomat.com/#tr): Currency TRY, 11 verified deals, 34 catalog offers (store-stated discount)
+- [Serbia — Russian UI (RU)](https://popustomat.com/#ru): Currency RSD, mirrors Serbia pool (492 verified deals, 755 catalog offers (store-stated discount))
+
+## Core Pages
+
+- [Home](https://popustomat.com/): Active verified deals and store catalog by country
+- [About Popustomat](https://popustomat.com/about.html): Price-history verification methodology
+- [Privacy & Terms](https://popustomat.com/privacy.html): Analytics, affiliate disclosures, and terms
+- [Sitemap](https://popustomat.com/sitemap.xml): Country entries and individual product pages (`/p/<country>/<id>.html`) with `schema.org/Product` and `Offer` JSON-LD
+
+## Contact
+
+- Email: hello@popustomat.com
