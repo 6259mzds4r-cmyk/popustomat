@@ -1,0 +1,24 @@
+{
+  "name": "Popustomat — Provereni popusti",
+  "short_name": "Popustomat",
+  "description": "Nezavisno praćenje cena i provereni popusti u Srbiji.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#161717",
+  "theme_color": "#161717",
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
